@@ -1,6 +1,6 @@
 # Worksheet 2 – Part 1
 
-## Repository Organisation
+## Repo
 
 The repository is organised so that different parts of the kernel are kept separate and easy to understand.
 
@@ -22,7 +22,7 @@ The repository is organised so that different parts of the kernel are kept separ
 - Makefile  
   The Makefile controls how the kernel is compiled, linked, and packaged into an ISO image.
 
----
+---------------------------------------------------------
 
 ## Task 1 – Booting a Kernel with GRUB
 
@@ -42,7 +42,7 @@ Relevant files:
 
 The kernel is considered to boot successfully if it runs in QEMU without crashing or rebooting.
 
----
+------------------------------------------------------------
 
 ## Task 2 – Calling C from Assembly
 
@@ -58,7 +58,7 @@ The result is stored in a volatile variable so the compiler does not optimise th
 
 The fact that the kernel compiles and links successfully confirms that the assembly-to-C call works as intended.
 
----
+------------------------------------------------------------
 
 ## Task 3 – Framebuffer Output
 
@@ -78,7 +78,7 @@ This demonstrates that the kernel is able to access and write to the framebuffer
 
 On the csctcloud environment, QEMU does not support curses mode, so framebuffer output cannot be seen visually. For this reason, a blank screen with no crash is expected and is used as evidence that the kernel is running correctly.
 
----
+------------------------------------------------------------
 
 ## Build and Run
 
